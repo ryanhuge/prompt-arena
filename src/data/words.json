@@ -1,0 +1,47 @@
+{
+  "words": [
+    { "id": "e01", "word": "貓", "difficulty": "easy", "forbidden": [] },
+    { "id": "e02", "word": "橋", "difficulty": "easy", "forbidden": [] },
+    { "id": "e03", "word": "雨傘", "difficulty": "easy", "forbidden": [] },
+    { "id": "e04", "word": "日落", "difficulty": "easy", "forbidden": [] },
+    { "id": "e05", "word": "鏡子", "difficulty": "easy", "forbidden": [] },
+    { "id": "e06", "word": "蠟燭", "difficulty": "easy", "forbidden": [] },
+    { "id": "e07", "word": "風箏", "difficulty": "easy", "forbidden": [] },
+    { "id": "e08", "word": "鑰匙", "difficulty": "easy", "forbidden": [] },
+    { "id": "e09", "word": "氣球", "difficulty": "easy", "forbidden": [] },
+    { "id": "e10", "word": "影子", "difficulty": "easy", "forbidden": [] },
+
+    { "id": "m01", "word": "等待", "difficulty": "medium", "forbidden": ["等候", "耐心"] },
+    { "id": "m02", "word": "迷路", "difficulty": "medium", "forbidden": ["迷失", "方向", "找不到"] },
+    { "id": "m03", "word": "告別", "difficulty": "medium", "forbidden": ["再見", "離開"] },
+    { "id": "m04", "word": "靈感", "difficulty": "medium", "forbidden": ["創意", "想法", "啟發"] },
+    { "id": "m05", "word": "擁抱", "difficulty": "medium", "forbidden": ["抱", "摟", "懷抱"] },
+    { "id": "m06", "word": "遺忘", "difficulty": "medium", "forbidden": ["忘記", "記不住", "失憶"] },
+    { "id": "m07", "word": "失眠", "difficulty": "medium", "forbidden": ["睡不著", "睡眠", "清醒"] },
+    { "id": "m08", "word": "猶豫", "difficulty": "medium", "forbidden": ["猶疑", "決定", "遲疑"] },
+    { "id": "m09", "word": "偷看", "difficulty": "medium", "forbidden": ["偷", "窺視", "看"] },
+    { "id": "m10", "word": "道歉", "difficulty": "medium", "forbidden": ["對不起", "抱歉", "認錯"] },
+
+    { "id": "h01", "word": "自由", "difficulty": "hard", "forbidden": ["束縛", "限制", "解放", "無拘無束"] },
+    { "id": "h02", "word": "距離", "difficulty": "hard", "forbidden": ["遠", "近", "長度", "空間"] },
+    { "id": "h03", "word": "默契", "difficulty": "hard", "forbidden": ["溝通", "配合", "心靈感應", "默默"] },
+    { "id": "h04", "word": "孤獨", "difficulty": "hard", "forbidden": ["寂寞", "一個人", "獨自", "孤單"] },
+    { "id": "h05", "word": "矛盾", "difficulty": "hard", "forbidden": ["衝突", "對立", "相反", "矛", "盾"] },
+    { "id": "h06", "word": "命運", "difficulty": "hard", "forbidden": ["注定", "天意", "宿命", "運氣"] },
+    { "id": "h07", "word": "尊嚴", "difficulty": "hard", "forbidden": ["面子", "尊重", "驕傲", "自尊"] },
+    { "id": "h08", "word": "信任", "difficulty": "hard", "forbidden": ["相信", "信賴", "放心", "信用"] },
+    { "id": "h09", "word": "浪漫", "difficulty": "hard", "forbidden": ["愛情", "約會", "情調", "羅曼蒂克"] },
+    { "id": "h10", "word": "歸屬", "difficulty": "hard", "forbidden": ["屬於", "家", "歸宿", "認同"] },
+
+    { "id": "x01", "word": "懷舊", "difficulty": "hell", "forbidden": ["記憶", "過去", "從前", "童年", "回憶", "時光"] },
+    { "id": "x02", "word": "儀式感", "difficulty": "hell", "forbidden": ["儀式", "典禮", "慶祝", "正式", "隆重", "特別"] },
+    { "id": "x03", "word": "存在感", "difficulty": "hell", "forbidden": ["存在", "注意", "忽略", "透明", "被看見", "認同"] },
+    { "id": "x04", "word": "留白", "difficulty": "hell", "forbidden": ["空白", "空間", "什麼都沒有", "省略", "未說"] },
+    { "id": "x05", "word": "既視感", "difficulty": "hell", "forbidden": ["似曾相識", "經歷過", "重複", "熟悉", "夢"] },
+    { "id": "x06", "word": "鄉愁", "difficulty": "hell", "forbidden": ["想家", "故鄉", "家鄉", "思念", "離鄉", "遠方"] },
+    { "id": "x07", "word": "頓悟", "difficulty": "hell", "forbidden": ["明白", "理解", "突然", "開悟", "領悟", "恍然大悟"] },
+    { "id": "x08", "word": "共鳴", "difficulty": "hell", "forbidden": ["共感", "感同身受", "同感", "一樣", "理解", "回響"] },
+    { "id": "x09", "word": "疏離", "difficulty": "hell", "forbidden": ["疏遠", "距離", "冷漠", "隔閡", "陌生", "不親近"] },
+    { "id": "x10", "word": "執念", "difficulty": "hell", "forbidden": ["執著", "堅持", "放不下", "固執", "念頭", "偏執"] }
+  ]
+}
